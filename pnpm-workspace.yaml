@@ -3,6 +3,6 @@ allowBuilds:
   core-js: true
   es5-ext: true
   esbuild: true
-  simple-git-hooks: true
+  simple-git-hooks: false
 overrides:
   "@ruan-cat/utils": "4.11.0"

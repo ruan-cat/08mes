@@ -6,3 +6,6 @@ allowBuilds:
   simple-git-hooks: false
 overrides:
   "@ruan-cat/utils": "4.11.0"
+
+minimumReleaseAgeExclude:
+  - "@ruan-cat/commitlint-config@5.2.1"

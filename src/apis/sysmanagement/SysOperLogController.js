@@ -62,7 +62,7 @@ export function getOperationLogPage({ query, success = () => {}, fail = () => {}
 }
 
 /** 获取日志详情。*/
-export function getOperationLogPage({ operId, success = () => {}, fail = () => {} }) {
+export function getOperationLogDetail({ operId, success = () => {}, fail = () => {} }) {
 	return Request.request(
 		Request.GET,
 		"/sys/operlog/{operId}",
